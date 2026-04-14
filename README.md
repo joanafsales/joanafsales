@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there 👋 
 
-<!--
-**joanafsales/joanafsales** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ I’m Joana Farias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Front-End Developer in training | HTML, CSS, and JavaScript
+🎓 Bachelor’s degree in Computer Science
+
+🚀 I build responsive interfaces focused on usability and clean code
+
+🛠️ I use Git and GitHub for version control
+
+🎯 I’m seeking my first opportunity to learn, grow, and contribute to a team
